@@ -3,11 +3,11 @@ pluginManagement {
         gradlePluginPortal()
         maven {
             name = 'MinecraftForge'
-            url = 'https://minecraftforge.net'
+            url = 'https://maven.minecraftforge.net/'
         }
         maven {
             name = 'SpongePowered'
-            url = 'https://spongepowered.org'
+            url = 'https://repo.spongepowered.org/repository/maven-public/'
         }
     }
 }
