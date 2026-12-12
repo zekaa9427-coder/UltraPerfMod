@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="ultraperf"
+version="1.0.0"
+displayName="Ultra Performance"
+authors="Zhenya"
+description='''
+Оптимизация дальних сущностей, частиц и памяти для сборок с большим количеством модов.
+'''
+
+[[dependencies.ultraperf]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.ultraperf]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
